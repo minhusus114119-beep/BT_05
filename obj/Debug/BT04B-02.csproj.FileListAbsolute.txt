@@ -1,0 +1,11 @@
+D:\BT04B\BT04B-02\bin\Debug\BT04B-02.exe.config
+D:\BT04B\BT04B-02\bin\Debug\BT04B-02.exe
+D:\BT04B\BT04B-02\bin\Debug\BT04B-02.pdb
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.csproj.AssemblyReference.cache
+D:\BT04B\BT04B-02\obj\Debug\BT04B_02.Form1.resources
+D:\BT04B\BT04B-02\obj\Debug\BT04B_02.Properties.Resources.resources
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.csproj.GenerateResource.cache
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.csproj.CoreCompileInputs.cache
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.exe
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.pdb
+D:\BT04B\BT04B-02\obj\Debug\BT04B-02.exe.config
